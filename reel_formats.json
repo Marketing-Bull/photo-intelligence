@@ -1,0 +1,78 @@
+[
+  {
+    "id": "story",
+    "title": "Hook, build, payoff",
+    "summary": "A clear opening, one development, and a visual payoff.",
+    "guidance": "Open on the strongest recognizable action or detail. Add a shot that moves the same story forward. Close on the visible consequence or best detail. One exceptional video may stand alone.",
+    "minimum": 1,
+    "opening": 2.4,
+    "middle": 2.4,
+    "closing": 3.2,
+    "slots": [
+      {"id":"opening","role":"opener","beat":"setup","seconds":2.4,"motion":"preferred","framing":"vertical-friendly","media":["photo","video"]},
+      {"id":"development","role":"action","beat":"action","seconds":2.4,"motion":"preferred","framing":"any","media":["photo","video"],"optional":true},
+      {"id":"ending","role":"payoff","beat":"payoff","seconds":3.2,"motion":"any","framing":"any","media":["photo","video"],"optional":true}
+    ]
+  },
+  {
+    "id": "recap",
+    "title": "Camera-roll recap",
+    "summary": "A quick chronological montage of real moments.",
+    "guidance": "Choose distinct frames from a shared period or theme. Place them in capture order when dates are available. Open on a recognizable detail and hold on the strongest final image. Avoid claiming a month or milestone that isn't visible or supported by a capture date.",
+    "minimum": 3,
+    "opening": 1.7,
+    "middle": 2.1,
+    "closing": 2.8,
+    "slots": [
+      {"id":"opening","role":"opener","beat":"setup","seconds":1.7,"motion":"preferred","framing":"vertical-friendly","media":["photo","video"]},
+      {"id":"moment","role":"action","beat":"action","seconds":2.1,"motion":"any","framing":"any","media":["photo","video"]},
+      {"id":"extra","role":"cutaway","beat":"action","seconds":2.1,"motion":"any","framing":"any","media":["photo","video"],"optional":true},
+      {"id":"closing","role":"closing","beat":"payoff","seconds":2.8,"motion":"any","framing":"any","media":["photo","video"]}
+    ]
+  },
+  {
+    "id": "reveal",
+    "title": "Before & after reveal",
+    "summary": "Establish the before shot, then give the change room to land.",
+    "guidance": "Only use when the same subject, object, or scene can be matched to two visibly different states. Establish the earlier state, optionally show the process, and end on the visible result. Never infer a transformation between unrelated scenes.",
+    "minimum": 2,
+    "opening": 1.5,
+    "middle": 2.0,
+    "closing": 3.5,
+    "slots": [
+      {"id":"before","role":"before","beat":"setup","seconds":1.5,"motion":"any","framing":"any","media":["photo","video"]},
+      {"id":"change","role":"action","beat":"action","seconds":2.0,"motion":"preferred","framing":"any","media":["photo","video"],"optional":true},
+      {"id":"after","role":"payoff","beat":"payoff","seconds":3.5,"motion":"any","framing":"any","media":["photo","video"],"evidence":"outcome"}
+    ]
+  },
+  {
+    "id": "favorites",
+    "title": "Quick-cut favorites",
+    "summary": "Show three visually distinct picks around one subject.",
+    "guidance": "Build a short list around a real common theme. Pick three visually distinct views or items, use the clearest image first, and avoid repeating near-duplicates. Write a specific list hook without inventing a ranking.",
+    "minimum": 3,
+    "opening": 1.3,
+    "middle": 1.4,
+    "closing": 2.1,
+    "slots": [
+      {"id":"first","role":"opener","beat":"setup","seconds":1.3,"motion":"any","framing":"vertical-friendly","media":["photo","video"]},
+      {"id":"second","role":"cutaway","beat":"action","seconds":1.4,"motion":"any","framing":"any","media":["photo","video"]},
+      {"id":"third","role":"closing","beat":"payoff","seconds":2.1,"motion":"any","framing":"any","media":["photo","video"]}
+    ]
+  },
+  {
+    "id": "howTo",
+    "title": "Mini how-to",
+    "summary": "Show a result, a visible step, and a useful detail.",
+    "guidance": "Use only when a concrete process is visible. Open on the result or the action that makes the task obvious, follow with the observed steps, then end on the useful result or detail. Do not invent instructions or supply steps from general knowledge.",
+    "minimum": 3,
+    "opening": 1.8,
+    "middle": 2.8,
+    "closing": 3.2,
+    "slots": [
+      {"id":"setup","role":"opener","beat":"setup","seconds":1.8,"motion":"preferred","framing":"vertical-friendly","media":["photo","video"]},
+      {"id":"step","role":"action","beat":"action","seconds":2.8,"motion":"preferred","framing":"any","media":["photo","video"],"evidence":"action"},
+      {"id":"result","role":"payoff","beat":"payoff","seconds":3.2,"motion":"any","framing":"any","media":["photo","video"],"evidence":"outcome"}
+    ]
+  }
+]

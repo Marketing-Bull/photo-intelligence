@@ -1,0 +1,8 @@
+.venv/
+.venv
+.build/
+dist/
+__pycache__/
+.DS_Store
+classification-sample.json
+/deliverables/Photo-Intelligence-Launch-Kit.zip
