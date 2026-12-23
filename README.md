@@ -46,7 +46,7 @@ There is no download to double-click yet, so installing it takes a few commands 
 | You need | Why |
 | --- | --- |
 | A Mac with macOS 14 or later | Runs the app |
-| [Xcode](https://developer.apple.com/xcode/), opened once | Builds the app |
+| [Xcode](https://developer.apple.com/xcode/), opened once with its license accepted | Builds the app |
 | [Homebrew](https://brew.sh) | Installs Python and FFmpeg |
 | Python 3.11 | Reads your Photos library |
 | FFmpeg | Reads video |
@@ -71,6 +71,8 @@ cd photo-intelligence
 ```
 
 The app opens when the build finishes. You'll find it at `dist/Photo Intelligence.app`. Keep it in that folder, because it uses the Python setup next to it.
+
+On first launch the app reads your main Photos library, in read-only mode. To try the build on sample media before it opens your library, run `./script/test_first_cycle.sh` in place of the last command. It makes its own synthetic photos and videos and checks search, tagging and reel export.
 
 If the build says it requires Xcode, run `sudo xcode-select -s /Applications/Xcode.app` and try again. If your copy of Xcode has another name, use that name.
 
