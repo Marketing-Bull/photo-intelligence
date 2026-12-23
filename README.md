@@ -47,13 +47,14 @@ There is no download to double-click yet, so installing it takes a few commands 
 | --- | --- |
 | A Mac with macOS 14 or later | Runs the app |
 | [Xcode](https://developer.apple.com/xcode/), opened once | Builds the app |
+| [Homebrew](https://brew.sh) | Installs Python and FFmpeg |
 | Python 3.11 | Reads your Photos library |
 | FFmpeg | Reads video |
 | macOS 27 with Apple Intelligence, **or** [Ollama](https://ollama.com) with a vision model | Suggests tags and drafts posts |
 
 Search works without the last one. Speech transcription needs macOS 27.
 
-**1. Install Python and FFmpeg.** With [Homebrew](https://brew.sh):
+**1. Install Python and FFmpeg.** With Homebrew:
 
 ```sh
 brew install python@3.11 ffmpeg
@@ -64,14 +65,16 @@ brew install python@3.11 ffmpeg
 ```sh
 git clone https://github.com/Marketing-Bull/photo-intelligence.git
 cd photo-intelligence
-python3.11 -m venv .venv
+"$(brew --prefix python@3.11)/bin/python3.11" -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 ./script/build_and_run.sh
 ```
 
 The app opens when the build finishes. You'll find it at `dist/Photo Intelligence.app`. Keep it in that folder, because it uses the Python setup next to it.
 
-**3. No Apple Intelligence?** Install Ollama, then get a vision model:
+If the build says it requires Xcode, run `sudo xcode-select -s /Applications/Xcode.app` and try again. If your copy of Xcode has another name, use that name.
+
+**3. No Apple Intelligence?** On macOS 27, look in System Settings under Apple Intelligence & Siri. If it's off or missing, install Ollama, then get a vision model:
 
 ```sh
 ollama pull qwen2.5vl:7b
